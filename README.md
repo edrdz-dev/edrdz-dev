@@ -13,7 +13,7 @@
   <img src="./atelier/languages.4c38430d.svg" width="49%" alt="Top languages"/>
 </p>
 
-<p align="center"><img src="./atelier/activity.07a5cd79.svg" width="100%" alt="Contribution activity"/></p>
+<p align="center"><img src="./atelier/activity.3b483ee9.svg" width="100%" alt="Contribution activity"/></p>
 
 <p align="center">
   <a href="https://github.com/edrdz-dev/gieok"><img src="./atelier/repo-1.7aced2f5.svg" width="49%" alt="gieok"/></a>
@@ -21,6 +21,6 @@
 
 <p align="center"><img src="./atelier/stack.9b6f45a4.svg" width="100%" alt="Tech stack"/></p>
 
-<p align="center"><img src="./atelier/footer.3ad54303.svg" width="100%" alt="Footer"/></p>
+<p align="center"><img src="./atelier/footer.55f9c1b8.svg" width="100%" alt="Footer"/></p>
 
 <!-- readme-atelier:end -->
